@@ -68,3 +68,9 @@ _SNU VOICE_ collects SNU students’ voice. The attempts of SNU students to gath
 
 ## Competitive Landscape
 Refer to Google Docs. (Still messy and it's a table)
+
+## User Stories
+TODO
+
+## User Interface Requirements
+TODO
