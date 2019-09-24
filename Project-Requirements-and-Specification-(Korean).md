@@ -1,2 +1,6 @@
 ## Document Revision History
+- Rev. 1.1 2019-09-25 - create project abstract
 - Rev. 1.0 2019-09-24 - initial version
+
+## Project Abstract
+*SNU VOICE* collects SNU students’ voice. The attempts of SNU students to gather their opinions and share their informations through various methods (student council, school media, school organizations) have persisted, but most have been futile and lacking in quality. To solve this problem, *SNU VOICE* uses two microphones, *Tell Me* and *Hear Us*, to gather, deliver, and store the voices and opinions of SNU students in a permanent, accessible form. *Tell Me* is a wiki service only for SNU. In *Tell Me*, you will be able to access any SNU-related information. Freshmen, exchange students, those interested in double major/minor can all visit *Tell Me* to access the newest, temporary, verified SNU-related information. Go to *Tell Me* to get all info! *Hear Us* is a petition(청원) service devoted to SNU. *Hear Us* can gather the opinion of many to create a single, consistent voice that represents the student body. Hear Us는 단과대별, 학번별, 남녀별 청원 동참 명수와 시간별 청원 동참 인원 변동 그래프 등 통계 및 시각 자료를 직관적인 디자인으로 제공한다. To make a better SNU, go to *Hear Us*!
