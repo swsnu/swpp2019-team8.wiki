@@ -1,6 +1,4 @@
 ## Document Revision History
-* Rev. 1.2 2019-09-25 - create customer
-* Rev. 1.1 2019-09-25 - create project abstract
 * Rev. 1.0 2019-09-24 - initial version
 
 ## Project Abstract
