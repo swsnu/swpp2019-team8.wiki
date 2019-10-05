@@ -65,7 +65,19 @@ _SNU VOICE_ collects SNU students’ voice. The attempts of SNU students to gath
 </table>
 
 ## Competitive Landscape
-Refer to Google Docs. (Still messy and it's a table)
+###  _Tell Me_
+|  | _Tell Me_ | SNU PEDIA | Campus Community | Facebook Community | Student Council Bulletin | School Homepage | Namu.wiki | Offline Conversation
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Only for SNU? | O | O | O | O | O | O |   |   |
+| Permanent? | O |   | O |   |   | O | O |   |
+| Accessible? | O |   | O | O | O | O | O |   |
+| Time and effort efficient in collecting/creating information? | O |   |   |   |   |   | O |   |
+| Contain subjective opinions? | O |   | O | O |   |   | O | O |
+| Are information verified by the mass? | O |   |   |   |   |   | O |   |
+| Can user selectively blur out faces/texts when uploading photos (using ML-based technology)? | O |   |   |   |   |   |   |   |
+
+#### Strongest Competitor: Namu.wiki
+Namu.wiki is undeniably a great wiki service, but its broad scope of content often leads to lower quality and quantity in information concerning smaller categories. All information about SNU, in specific, are only common knowledge that are essentially useless for actual SNU members. Hence _Tell Me_ will focus its contents on SNU and SNU members, creating a permanent, accessible wiki platform that also holds some extent of subjective opinions (verified by the members). These specific traits will be able to satisfy the needs of SNU members unsolvable by other information platforms.
 
 ## User Stories
 TODO
