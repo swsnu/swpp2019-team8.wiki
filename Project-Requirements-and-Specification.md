@@ -79,6 +79,20 @@ _SNU VOICE_ collects SNU students’ voice. The attempts of SNU students to gath
 #### Strongest Competitor: Namu.wiki
 Namu.wiki is undeniably a great wiki service, but its broad scope of content often leads to lower quality and quantity in information concerning smaller categories. All information about SNU, in specific, are only common knowledge that are essentially useless for actual SNU members. Hence _Tell Me_ will focus its contents on SNU and SNU members, creating a permanent, accessible wiki platform that also holds some extent of subjective opinions (verified by the members). These specific traits will be able to satisfy the needs of SNU members unsolvable by other information platforms.
 
+###  _Hear Us_
+|  | _Hear Us_ | Wallposter | Student Council | Rally / Protest | Campus Community | Change.org | National Petition | Online Survey / Offline Signature
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Only for SNU? | O | O | O | O | O |   |   | O |
+| Accessible? | O |   |   |   | O | O | O |   |
+| Is support for a specific argument easily quantifiable? | O |   |   | O |   | O | O | O |
+| Is personal information processed by a transparent, automated system? | O |   |   |   | O | O | O |   |
+| Devoted to opinion expression? | O | O |   | O |   | O | O | O |
+| Has utility? | O |   | O | O |   |   |   | O |
+| Offers (visual) statistics? | O |   |   |   |   |   |   |   |
+
+#### Strongest Competitor: National Petition
+The National Petition site is a great web service, but its main principle is “The government answers to the people”; it focuses on issues of diverse fields and people. Posting in-campus issues on the National Petition site have been attempted but lacked utility, and such issues are relatively unrelated to the National Petition site’s principle. Rather, _Hear Us_ will focus on SNU and its members, creating an accessible “opinion expression/support” platform that further offers visual representation of vote statistics. Unlike the National Petition, where receiving the government’s answer is the main purpose, _Hear Us_ will concentrate on publicizing in-campus issues and collecting the SNU members’ voice into one.
+
 ## User Stories
 TODO
 
