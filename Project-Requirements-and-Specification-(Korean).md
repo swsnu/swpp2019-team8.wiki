@@ -21,22 +21,22 @@ _SNU VOICE_ collects SNU students’ voice. The attempts of SNU students to gath
         <tr valign=top>
             <td>
                 <ul>
-                    <li>-	Freshmen who lack campus-related knowledge</li>
-                    <li>-	Students interested in going to exchange and/or double major</li>
-                    <li>-	Students who don’t know specific administrative procedures for specific tasks</li>
-                    <li>-	Those searching for a student circle that fits them</li>
-                    <li>-	Those who wish to see campus issues (social, academic) in one simple format</li>
-                    <li>-	Students who want to search for quality information in a swift manner</li>
-                    <li>-	Students who want to share information that they know</li>
+                    <li>Freshmen who lack campus-related knowledge</li>
+                    <li>Students interested in going to exchange and/or double major</li>
+                    <li>Students who don’t know specific administrative procedures for specific tasks</li>
+                    <li>Those searching for a student circle that fits them</li>
+                    <li>Those who wish to see campus issues (social, academic) in one simple format</li>
+                    <li>Students who want to search for quality information in a swift manner</li>
+                    <li>Students who want to share information that they know</li>
                 </ul>
             </td>
             <td>
                 <ul>
-                    <li>-	Those who want to collect the voices and opinions of the students (concerning a social issue) </li>
-                    <li>-	Those who want to send support to students raising their opinions</li>
-                    <li>-	Students curious about which in-campus issues receive how much support</li>
-                    <li>-	Student press that needs statistical data for news reports</li>
-                    <li>-	Students who want to make a better SNU</li>
+                    <li>Those who want to collect the voices and opinions of the students (concerning a social issue) </li>
+                    <li>Those who want to send support to students raising their opinions</li>
+                    <li>Students curious about which in-campus issues receive how much support</li>
+                    <li>Student press that needs statistical data for news reports</li>
+                    <li>Students who want to make a better SNU</li>
                 </ul>
             </td>
         </tr>
@@ -47,17 +47,17 @@ _SNU VOICE_ collects SNU students’ voice. The attempts of SNU students to gath
         <tr valign=top>
             <td>
                 <ul>
-                    <li>-	(Non SNU, young) students who want to indirectly experience SNU through information posted by SNU students</li>
-                    <li>-	Those who need detailed/subjective information about SNU</li>
-                    <li>-	Faculty members that wish to share SNU-related information</li>
-                    <li>-	Those who want to know more about SNU</li>
+                    <li>(Non SNU, young) students who want to indirectly experience SNU through information posted by SNU students</li>
+                    <li>Those who need detailed/subjective information about SNU</li>
+                    <li>Faculty members that wish to share SNU-related information</li>
+                    <li>Those who want to know more about SNU</li>
                 </ul>
             </td>
             <td>
                 <ul>
-                    <li>-	Campus organizations that want to know the students’ demands opinions</li>
-                    <li>-	Those curious about which in-campus issues receive how much support</li>
-                    <li>-	(Off campus) Press that needs statistical data for news reports</li>
+                    <li>Campus organizations that want to know the students’ demands opinions</li>
+                    <li>Those curious about which in-campus issues receive how much support</li>
+                    <li>(Off campus) Press that needs statistical data for news reports</li>
                 </ul>
             </td>
         </tr>
