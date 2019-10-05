@@ -15,49 +15,49 @@ _SNU VOICE_ collects SNU students’ voice. The attempts of SNU students to gath
     </thead>
     <tbody>
         <tr align=center>
-            <td rowspan=2>주타겟층</td>
-            <td colspan=2>모든 서울대학교 학생</td>
+            <td rowspan=2>Main target audience</td>
+            <td colspan=2>All SNU students</td>
         </tr>
         <tr valign=top>
             <td>
                 <ul>
-                    <li>모르는 것이 많은 새내기</li>
-                    <li>교환학생 및 복부전에 관심 있는 학생</li>
-                    <li>어떤 task를 수행하는 데에 필요한 행정 절차를 모르는 학생</li>
-                    <li>자신에게 맞는 동아리를 탐색하는 학생</li>
-                    <li>학내 정치 이슈에 대한 하나의 정리된 문서를 보고 싶은 학생</li>
-                    <li>필요한 양질의 정보를 빠르고 편리하게 찾고 싶은 학생</li>
-                    <li>자신이 알고 있는 정보를 공유하고 싶은 학생</li>
+                    <li>-	Freshmen who lack campus-related knowledge</li>
+                    <li>-	Students interested in going to exchange and/or double major</li>
+                    <li>-	Students who don’t know specific administrative procedures for specific tasks</li>
+                    <li>-	Those searching for a student circle that fits them</li>
+                    <li>-	Those who wish to see campus issues (social, academic) in one simple format</li>
+                    <li>-	Students who want to search for quality information in a swift manner</li>
+                    <li>-	Students who want to share information that they know</li>
                 </ul>
             </td>
             <td>
                 <ul>
-                    <li>학내 이슈에 대해 학생들의 목소리를 모아 하나의 큰 일관된 목소리를 내고자 하는 학생</li>
-                    <li>학내 이슈에 대해 앞장서 목소리를 내는 이들에게 지지를 보내고 싶은 학생</li>
-                    <li>학내 어떤 이슈들이 누구에게 얼만큼의 관심과 지지를 받고 있는지 궁금한 학생</li>
-                    <li>학내 이슈에 대한 학생들의 여론 조사 및 보도를 위해 통계/시각 자료가 필요한 학생 언론</li>
-                    <li>좀 더 나은 서울대를 만들고 싶은 학생</li>
+                    <li>-	Those who want to collect the voices and opinions of the students (concerning a social issue) </li>
+                    <li>-	Those who want to send support to students raising their opinions</li>
+                    <li>-	Students curious about which in-campus issues receive how much support</li>
+                    <li>-	Student press that needs statistical data for news reports</li>
+                    <li>-	Students who want to make a better SNU</li>
                 </ul>
             </td>
         </tr>
         <tr align=center>
-            <td rowspan=2>부타겟층</td>
-            <td colspan=2>서울대학교에 관심있는 서울대학교 구성원 및 비구성원</td>
+            <td rowspan=2>Sub-target audience</td>
+            <td colspan=2>Constituent/non-constituent members interested in SNU</td>
         </tr>
         <tr valign=top>
             <td>
                 <ul>
-                    <li>서울대학교 학생들이 직접 쓴 글을 통해 서울대학교를 간접 체험하고자 하는 초중고 학생</li>
-                    <li>서울대학교와 관련해 매우 구체적이거나 주관적인 정보가 필요한 사람</li>
-                    <li>서울대학교와 관련해 유용한 정보를 공유하고자 하는 (학생이 아닌) 서울대학교 구성원</li>
-                    <li>서울대학교가 궁금한 사람</li>
+                    <li>-	(Non SNU, young) students who want to indirectly experience SNU through information posted by SNU students</li>
+                    <li>-	Those who need detailed/subjective information about SNU</li>
+                    <li>-	Faculty members that wish to share SNU-related information</li>
+                    <li>-	Those who want to know more about SNU</li>
                 </ul>
             </td>
             <td>
                 <ul>
-                    <li>학생들의 여론 및 요구 사항을 알고 싶은 본부, 행정실 등 학내 기관</li>
-                    <li>학내 어떤 이슈들이 누구에게 얼만큼의 관심과 지지를 받고 있는지 궁금한 사람</li>
-                    <li>학내 이슈에 대한 학생들의 여론 조사 및 보도를 위해 통계/시각 자료가 필요한 학외 언론</li>
+                    <li>-	Campus organizations that want to know the students’ demands opinions</li>
+                    <li>-	Those curious about which in-campus issues receive how much support</li>
+                    <li>-	(Off campus) Press that needs statistical data for news reports</li>
                 </ul>
             </td>
         </tr>
