@@ -97,4 +97,5 @@ The National Petition site is a great web service, but its main principle is “
 TODO
 
 ## User Interface Requirements
-TODO
+![UI_1](https://user-images.githubusercontent.com/26313346/66265286-fd85ac80-e84e-11e9-809e-792ec53040e7.png)
+![UI_2](https://user-images.githubusercontent.com/26313346/66265287-feb6d980-e84e-11e9-99d9-031aa107f0a5.jpg)
