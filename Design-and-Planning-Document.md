@@ -334,7 +334,7 @@ Detailed specifications of RESTful APIs are as following:
 | Debate Comment | /debate/:debate_id | Get comments of specific Debate | Create new Debate Comment | X | X | 
 | Petition | /petition | X | Create new Petition | X | X | 
 | | /petition/:category/vote | Get petitions by vote number of specific category | X | X | X |
-| | /petition/:category/vote | Get petitions by deadline of specific category | X | X | X |
+| | /petition/:category/latest | Get petitions by deadline of specific category | X | X | X |
 | | /petition/:petition_id | Get specific petition | X | X | X |
 | Petition Comment | /petition/:petition_id/comment | Get comments of specific Petition | Create new Petition Comment | X | X |
 | *Statistics | | | | | |
