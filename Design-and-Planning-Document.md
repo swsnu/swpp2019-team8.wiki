@@ -298,7 +298,7 @@ Here is frontend components, subcomponents, and action creators. The attributes 
   * getPetitionsByCategoryAndDeadline(category : string) : Call backend API to get petitions by category, and return the result sorted by latest.
   * getPetitionByPetitionId(petition_id : int) : Call backend API to get petition by petition_id, and return the result.
   * getPetitionsByUserId(user_id :int) : Call backend API to get petitions by user_id, and return the result.
-* 6.Petition Comment
+7. Petition Comment
   * getPetitionCommetnsByPetitionId(petition_id : int) : Call backend API to get comments by petition_id, and return the result.
   * postPetitionComments(petition_id : int, comment) : Call backend API to create comment, and return the result
 
