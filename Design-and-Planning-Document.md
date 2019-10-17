@@ -337,7 +337,8 @@ Detailed specifications of RESTful APIs are as following:
 | | /petition/:category/vote | Get petitions by deadline of specific category | X | X | X |
 | | /petition/:petition_id | Get specific petition | X | X | X |
 | Petition Comment | /petition/:petition_id/comment | Get comments of specific Petition | Create new Petition Comment | X | X |
-| *Statistics | | | | | | 
+| *Statistics | | | | | |
+
 *Detailed specifications of RESTful APIs of statistic will be discussed later.
 
 ## Implementation Plan
