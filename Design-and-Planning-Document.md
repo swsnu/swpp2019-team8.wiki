@@ -28,31 +28,31 @@ Here is user interface for view design.
 
 Description of functionality and requirements for each page:
 
-* 1.Main page (‘/’)
+1. Main page (‘/’)
   * Sign in
   * Click ‘TELL ME’ button to navigate to Tell Me page
   * Click ‘HEAR US’ button to navigate to Hear Us page
 
-* 2.Sign Up page (‘/sign_up’)
+2. Sign Up page (‘/sign_up’)
   * Sign up a new user
   * Get email, password, nickname, gender, status as user inputs
   * If status is ‘Student’, user must additionally input Student ID, Department and major
 
-* 3.Tell Me page (‘/tell_me’)
+3. Tell Me page (‘/tell_me’)
   * Search document
   * Explanation: describe Tell Me service and explain website rules
 
-* 4.Document Search Fail page (‘/tell_me/search_fail’)
+4. Document Search Fail page (‘/tell_me/search_fail’)
   * Search document
   * Recommend user to create new document
 
-* 5.Document Detail page (‘/tell_me/documents/:document_title’)
+5. Document Detail page (‘/tell_me/documents/:document_title’)
   * Search document
   * Show title and content of searched document
   * Click ‘Edit’ button to navigate to Document Edit page
   * Click ‘Debate’ button to navigate to Debate List page
 
-* 6.Document Create page (‘/tell_me/create’)
+6. Document Create page (‘/tell_me/create’)
   * Create new document
   * Get document title, content as user inputs
   * There are two tabs, ‘Write’ and ‘Preview’
@@ -61,11 +61,11 @@ Description of functionality and requirements for each page:
   * Click ‘Add Photo’ button to navigate to Photo Upload page
   * Click ‘Confirm’ button to create new document with current user inputs, and navigate to that document’s Document Detail page
 
-* 7.Document Edit page (‘tell_me/documents/:document_title/edit’)
+7. Document Edit page (‘tell_me/documents/:document_title/edit’)
   * Edit existing document
   * Functions and requirements are same as Document Create page, except title and content input textareas are already filled with existing document’s title and content
 
-* 8.Photo Upload page (‘/tell_me/photo’)
+8. Photo Upload page (‘/tell_me/photo’)
   * Upload photo
   * Allow selectively blurring out parts of photo (faces and texts)
   * Get photo image file, photo title, and photo explanation as user inputs
@@ -75,22 +75,22 @@ Description of functionality and requirements for each page:
   * In ‘Preview’ tab, if any rectangle is clicked in ‘Original’, the corresponding area covered by that rectangle is now blurred, and the rectangle is not visible 
   * Click ‘Confirm’ button to navigate back to Document Edit page. Now, there is a link of the uploaded image (usable when writing document content) below the ‘Upload Photo’ button
 
-* 9.Debate List page (‘/tell_me/documents/:document_title/debates’)
+9. Debate List page (‘/tell_me/documents/:document_title/debates’)
   * Show list of debates about chosen document
   * Click on debate title to navigate to corresponding debate’s Debate Detail page
   * Click ‘New’ button to navigate to Debate Create page
 
-* 10.Debate Detail page (‘/tell_me/documents/:document_title/debates/:debate_id’)
+10. Debate Detail page (‘/tell_me/documents/:document_title/debates/:debate_id’)
   * Show debate comments
   * Get debate comment as user input
   * Click ‘Confirm’ button to post comment (input)
 
-* 11.Debate Create page (‘/tell_me/documents/:document_title/debates/create’)
+11. Debate Create page (‘/tell_me/documents/:document_title/debates/create’)
   * Create debate
   * Get debate title and debate content as user input
   * Click ‘Confirm’ to create new document with current user inputs, and navigate to that debate’s Debate Detail page
 
-* 12.Hear Us page (‘/hear_us’)
+12. Hear Us page (‘/hear_us’)
   * Search petition
   * Show petitions 5 top voted and the 5 latest petitions are listed. 
   * Click on any ‘Category’ button to only show petitions of that corresponding category
@@ -98,19 +98,19 @@ Description of functionality and requirements for each page:
   * Click ‘Mine’ button to navigate to My Petition page
   * Click ‘+’ button to navigate to Petition List page
 
-* 13.Petition Search page (‘/hear_us/search’)
+13. Petition Search page (‘/hear_us/search’)
   * Show search results
   * If no results exist, recommend user to create new petition
   * If result exists, show available petitions
   * Available petitions can be organized in specific orders (such as latest, top votes, etc.) by pressing on corresponding tabs 
   * Click ‘Create’ to navigate to Petition Create page
 
-* 14.Petition List page (‘/hear_us/petitions’)
+14. Petition List page (‘/hear_us/petitions’)
   * Show petitions
   * Click on any ‘Category’ button to only show petitions of that corresponding category
   * Petitions are listed depending on current tab. Tabs include: ‘Latest’, ‘Top Votes’, ‘Almost Due’
 
-* 15.Petition Detail page (‘/hear_us/:petition_id’)
+15. Petition Detail page (‘/hear_us/:petition_id’)
   * Show chosen petition, its details, its progress status and vote number
   * Show statistics of chosen petition votes
   * Get Petition Comment as user input`
@@ -119,17 +119,17 @@ Description of functionality and requirements for each page:
   * Click ‘Copy’ button to copy distribution link of current petition
   * Click ‘Vote’ button to vote to chosen petition
 
-* 16.Petition Create page (‘/hear_us/create’)
+16. Petition Create page (‘/hear_us/create’)
   * Create new petition
   * Get petition title, content, category, link and tag as user inputs
   * Click ‘Confirm’ button to create new petition and navigate to that petition’s Petition Detail page
 
-* 17.My Petition page (‘/hear_us/my_petition/:user_id)
+17. My Petition page (‘/hear_us/my_petition/:user_id)
   * Show petitions created by current user
   * Click petition title to navigate to that petition’s Petition Detail page
   * Click ‘New’ button to navigate to Petition Create page
 
-* 18.Petition Statistic page (‘/hear_us/:petition_id/statistics’)
+18. Petition Statistic page (‘/hear_us/:petition_id/statistics’)
   * Show pie chart/graphs of votes depending on gender, college, entrance year
   * Click ‘Download’ button to download those statistics in an excel form
 
@@ -150,14 +150,14 @@ Here is frontend components, subcomponents, and action creators. The attributes 
 ### Frontend Algorithms
 
 #### Components
-*For pages that needed to be signed in(PetitionCreate, MyPetition, DebateCreate)
-- ngOnInit() : Check user is signed in, if not redirect to SnuVoice page
+  *For pages that needed to be signed in(PetitionCreate, MyPetition, DebateCreate)
+  * ngOnInit() : Check user is signed in, if not redirect to SnuVoice page
 
-* 1.SnuVoice
+1. SnuVoice
   * onClickTellMeButton() : Redirect to TellMe page
   * onClickHearUsButton() : Redirect to HearUs page
 
-* 2.SignUp
+2. SignUp
   * onChangeEmailInput() : Change state.email(string) according to the input(email) user wrote, and check it is SnuMail or not.
   * onChangeVerifyCodeInput() : Change state.verifyCode according to the input(verify code) user wrote, and check it is right or not.
   * onChangePasswordConfirmInput() : Change state.passwordConfirm according to the input user wrote, and check it is same with the password or not.
@@ -172,45 +172,45 @@ Here is frontend components, subcomponents, and action creators. The attributes 
   * onClickSignUpConfirmButton() : Check all the inputs are correct. If they’re correct add new User, and Redirect to SnuVoice page. If not, alert which input is wrong.
   * onClickBackButton() : Redirect to SnuVoice page
 
-* 3.TellMe
+3. TellMe
   * onClickSearchConfirmButton() : Search the document according to search_input user typed. If exists, redirect to that DocumentDetail page. Else, redirect to DocumentSearchFail page
   * onClickCreateButton() : Redirect to DocumentCreate page.
 
-* 4.DocumentSearchFail
+4. DocumentSearchFail
   * onClickSearchConfirmButton() : Search the document according to search_input user typed. If exists, redirect to that DocumentDetail page. Else, redirect to DocumentSearchFail page
   * onClickCreateButton() : Redirect to DocumentCreate page.
 
-* 5.DocumentDetail
+5. DocumentDetail
   * mdToText() – Change Mark Down to Text (works while first rendering)
   * onClickEditButton() – Redirect to DocumentEdit page of the document user is in
   * onClickDebateButton() – Redirect to DebateList of the document
 
-* 6.DocumentCreate / DocumentEdit
+6. DocumentCreate / DocumentEdit
   * mdToText() – Change Mark Down to Text (works when user clicks preview_tab _button)
   * onClickDocumentConfirmButton() – Finish creating/editing the document and Redirect to the DocumentDeail page
   * onClickDocumentCancelButton() – Redirect to the page user was in without saving
   * onClickPhotoButton() – Redirect to PhotoUpload page
   * onClickTabButton() – Write tab to Preview tab or vice versa.
 
-* 7.PhotoUpload
+7. PhotoUpload
   * mdToText() – Change Mark Down to Text (works when user clicks preview_content_tab _button)
   * onClickPhotoConfirmButton() – Finish uploading the photo, and Redirect to the page the user was in.
   * onClickPhotoTabButton() – Edit Photo Tab to Preview tab or vice versa.
   * onClickContentTabButton()– Write Content Tab to Preview Content Tab or vice versa
   * onClickSelectButton() – Upload the photo.(헷갈린다)
 
-* 8.DebateList
+8. DebateList
   * onClickDeabteTitleButton() – Redirect to DebateDetail page that user clicked.
   * onClickNewDebateButton() – Redirect to DebateCreate page
 
-* 9.DebateCreate
+9. DebateCreate
   * onClickDebateConfirmButton() – Finish creating the debate and Redirect to the DebateDetail page.
   * onClickDebateCancelButton() – Redirect to the page user was in without saving
 
-* 10.DebateDetail
+10. DebateDetail
   * onClickCommentConfirmButton() – Add comment
 
-* 11.HearUs
+11. HearUs
   * onClickSearchConfirmButton() : Search the petition according to search_input user typed and Redirect to PetitionList page
   * onClickCreateButton() – Redirect to PetitionCreate page
   * onClickDetailButton() – Redirect to PetitionDetail page
@@ -218,7 +218,7 @@ Here is frontend components, subcomponents, and action creators. The attributes 
   * onClickMyPetititonButton() – Redirect to MyPetition page
   * onClickCategoryButton() – Show petitions according to the category user clicked.
 
-* 12.PetitionList / PetitionSearch
+12. PetitionList / PetitionSearch
   * onClickSearchConfirmButton() : Search the petition according to search_input user typed and Redirect to PetitionList page
   * onClickCreateButton() – Redirect to PetitionCreate page
   * onClickDetailButton() – Redirect to PetitionDetail page
@@ -228,19 +228,19 @@ Here is frontend components, subcomponents, and action creators. The attributes 
   * onClickPetitionTabButton() – Ongoing Petition Tab to Finished Petition Tab or vice versa
   * onClickPetitionOrderTabButton() – Sort petitions according to the button user clicked.
 
-* 13.MyPetition
+13. MyPetition
   * onClickSearchConfirmButton() : Search the petition according to search_input user typed and Redirect to PetitionList page
   * onClickCreateButton() – Redirect to PetitionCreate page
   * onClickDetailButton() – Redirect to PetitionDetail page
   * onClickListNumberButton() – Show petitions according to the Number user clicked(뭘 써야할지 모르겠누)
 
-* 14.PetitionDetail
+14. PetitionDetail
   * onClickCopyButton() – copy the url of the page
   * onClickListNumberButton() – Show comments according to the Number user clicked(뭘 써야할지 모르겠누)
   * onClickVoteButton() – Vote to the petition
   * onClcikStatButton() – Redirect to PetitionStatistic page
 
-* 15.PetitionCreate
+15. PetitionCreate
   * onClickAgreeToTermsCheckbox() – Change state of the checkbox
   * onClickCategorySelect() – Change category of the petition
   * onClickLinkAddButton() – Add link to the petition
@@ -250,13 +250,13 @@ Here is frontend components, subcomponents, and action creators. The attributes 
   * onClickPetitionConfirmButton() – Finish creating the petition and Redirect to the PetitionDetail page.
   * onClickPetitionCancelButton() – Redirect to the page user was in without saving
 
-* 16.PetitionStatistic
+16. PetitionStatistic
   * onClickTrendsCheckbox() – Change the element of the trend graph.
   * onClickDownloadButton() – Download the Excel file about more specified statistic
 
 #### Subcomponents
 
-* 1.UpperBar
+1. UpperBar
   * onClickSignInButton() : Check email and pw exists. If exists sign in or, alert “Email or Password is wrong”
   * onClickSignUpButton() : Redirect to SignUp page.
   * onClickSignOutButton() : Sign out… 머라 쓰누
@@ -264,7 +264,7 @@ Here is frontend components, subcomponents, and action creators. The attributes 
 
 #### ActionCreators
 
-* 1.User
+1. User
   * signUp(user) : Call signUp API, and returns the result
   * signIn(username : string, password : string ) : Call backend signin API, and return the result
   * signOut() : Call signout API.
@@ -273,26 +273,26 @@ Here is frontend components, subcomponents, and action creators. The attributes 
   * getUserByStudentId(student_id : string) : Call backend API to get user by student_id, and return the user.
   * getUserByNickname(nickname : string) : Call backend API to get user by nickname, and return the user.
 
-* 2.Document
+2. Document
   * postDocument(document) : Call backend API to create Document, and returns the result.
   * getDocumentById(document_id : int) : Call backend API, and returns the document.
   * putDocumentById(document_id : int, document) : Call backend API to edit Document, and returns the document.
 
-* 3.Photo
+3. Photo
   * postPhoto(photo) : Call backend API to post Photo, and returns the result.
   * getPhotoByTitle(photo_title : string) : Call backend API to get Photo by photo_title, and returns the result.
   * putPhotoByTitle(photo_title: string, photo) : Call backend API to edit Photo by photo_title, and returns the result.
 
-* 4.Debate
+4. Debate
   * getDebatesByDocumentId(document_id : int) : Call backend API to get Debates by document_id, and returns the result.
   * postDebateByDocumentId(document_id : int, debate) : Call backend API to edit the debate, and result the result.
   * getDebateByDebateId(docment_id : int, debate_id: int) : Call backend API to get debate by debate_id, and return the result.
 
-* 5.Debate Comment
+5. Debate Comment
   * getDebateCommentsByDeabteId(debate_id : int) : Call backend API to get debate comments by debate_id, and return the result.
   * postDebateCommentByDeabteId(debate_id : int, comment) : Call backend API to create debate comment, and return the result.
 
-* 6.Petition
+6. Petition
   * postPetition(petition) : Call backend API to create petition, and return the result.
   * getPetitionsByCategoryAndVoteNumber(category : string) : Call backend API to get petitions by category, and return the result sorted by decreasing order.
   * getPetitionsByCategoryAndDeadline(category : string) : Call backend API to get petitions by category, and return the result sorted by latest.
