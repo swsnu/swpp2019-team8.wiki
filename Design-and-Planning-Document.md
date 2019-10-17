@@ -24,7 +24,7 @@ Tell Me uses 4 models, Document, photo, debate, debate comment. Hear Us uses 2 m
 ### View
 Here is user interface for view design.
 
-*View Diagram
+![View](https://user-images.githubusercontent.com/48665246/67038166-e05bb280-f159-11e9-81a9-a26d6a83e042.png)
 
 Description of functionality and requirements for each page:
 
