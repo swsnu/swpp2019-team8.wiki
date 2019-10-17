@@ -141,7 +141,7 @@ Below is the axios design.
 The views are listed on the left hand side (frontend), and related models are listed on the right hand side (backend). Rightward arrows represent http requests with user inputs from the view, and leftward arrows represent http responses with data from the model. Above the arrows are the API that the controller uses to transfer JSON data (located below the arrow).
 
 ## Design Details
-### <Frontend Design>
+### Frontend Design
 ### Frontend Component
 Here is frontend components, subcomponents, and action creators. The attributes and the methods of each component are listed in each box.
 
@@ -311,7 +311,7 @@ Here are the relations between reducers and components.
 
 *Reducers Relation Diagram
 
-## <Backend Design>
+## Backend Design
 In the backend design, we use models from MVC.
 
 Detailed specifications of RESTful APIs are as following:
