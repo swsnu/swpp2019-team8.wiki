@@ -352,5 +352,4 @@ The National Petition site is a great web service, but its main principle is “
   * Once sign-out button is pressed and successfully done, sign-out button is changed to a sign-in button.
 
 ## User Interface Requirements
-![UI_1](https://user-images.githubusercontent.com/26313346/66265286-fd85ac80-e84e-11e9-809e-792ec53040e7.png)
-![UI_2](https://user-images.githubusercontent.com/26313346/66265287-feb6d980-e84e-11e9-99d9-031aa107f0a5.jpg)
+![View](https://user-images.githubusercontent.com/48665246/67038166-e05bb280-f159-11e9-81a9-a26d6a83e042.png)
