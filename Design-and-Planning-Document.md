@@ -305,7 +305,7 @@ Here is frontend components, subcomponents, and action creators. The attributes 
 ### Frontend Relation
 Here are the relations between components.
 
-*Component Relation Diagram
+![Frontend Relations (1)](https://user-images.githubusercontent.com/26313346/67040545-accf5700-f15e-11e9-9280-d1c7a7a98377.png)
 
 Here are the relations between reducers and components.
 
