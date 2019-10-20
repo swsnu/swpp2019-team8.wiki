@@ -367,18 +367,18 @@ The dependencies between tasks play an important part in determining the order o
 | Petition List     | 2                 | 1           | 3       | 김기완 | |
 | Comment Component | 1                 | 1           | 3       | 김기완 | |
 | My Petition       | 1                 | 1           | 3       | 김기완 | |
-| Document Create   | 2                 | 1           | 3       | 허동석, 서정록 | Markdown Handling |
+| Document Create   | 2                 | 1           | 3       | 서정록, 허동석 | Markdown Handling |
 | Petition Create   | 2                 | 1           | 3       | 허동석 | |
 | Debate Create     | 1                 | 1           | 3       | 허동석 | |
 | Document Edit     | 1                 | 1           | 3       | 허동석 | |
-| Photo Create      | 3                 | 2           | 3       | 허동석, 서정록 | File Upload |
-| Document Detail   | 2                 | 1           | 3       | 이동현, 서정록 | Markdown Handling |
+| Photo Create      | 3                 | 2           | 3       | 서정록, 허동석 | File Upload |
+| Document Detail   | 2                 | 1           | 3       | 서정록, 이동현 | Markdown Handling |
 | Petition Detail   | 1                 | 1           | 3       | 이동현 | |
 | Debate Detail     | 1                 | 1           | 3       | 이동현 | |
 | Statistic         | 5                 | 14          | 4       | 김기완, 허동석 | Making Charts, Export Excel | 
 | Photo Blur (ML)   | 5                 | 14          | 4       | 서정록, 이동현 | ML Visualize | 
-| Testing           | 4                 | 10          | 5       | 김기완, 허동석, 서정록, 이동현 | |
-| Design            | 3                 | 12          | 5       | 김기완, 허동석, 서정록, 이동현 | |
+| Testing           | 4                 | 10          | 5       | 김기완, 서정록, 이동현, 허동석 | |
+| Design            | 3                 | 12          | 5       | 김기완, 서정록, 이동현, 허동석 | |
 
 ## Testing
 ### Unit Testing
