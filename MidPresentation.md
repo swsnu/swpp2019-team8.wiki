@@ -1,0 +1,12 @@
+## Time plan
+- 5 min Presentation
+    - 2 min Explain our project 
+        - 1-line intro (이동현)
+        - Motivation (이동현)
+        - Main feature explanation (서정록)
+    - 3 min Demo
+        - Hear Us (허동석)
+        - Tell Me (김기완)
+- 5 min QnA (EVERYBODYYYYY)
+    - Photo blur
+    - Statistic
