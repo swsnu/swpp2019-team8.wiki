@@ -270,43 +270,44 @@ Below are frontend components, subcomponents, and action creators. The attribute
 ##### Action creators
 
 1. User
-    * signUp(user): Call signUp API, and return the result
-    * signIn(username: string, password: string ): Call backend signin API, and return the result
-    * signOut(): Call signout API
-    * getUserById(user_id: int): Call backend API to get user by user_id, and return the user
-    * getUserByEmail(email: string): Call backend API to get user by email, and return the user
-    * getUserByStudentId(student_id: string): Call backend API to get user by student_id, and return the user
-    * getUserByNickname(nickname: string): Call backend API to get user by nickname, and return the user
+    * postSignUp(user): Call backend signUp API, and return the result
+    * postSignIn(): Call backend signIn API, and return the result
+    * getSignOut(): Call backend signOut API
+    * getVerifyCode(email): Call backend API to verify email, and return the verify code
+    * getUserByUserId(user_id): Call backend API to get user by user id, and return the user
+    * editUser(user): Call backend API to edit user information, and return the result
+    * getUserToModify(user): Call backend API to modify user information, and return the user
+    * getUserByEmail(email): Call backend API to get user by email, and return the user
+    * getUserByStudentId(student_id):  Call backend API to get user by student id, and return the user
+    * getUserByNickname(nickname): Call backend API to get user by nickname, and return the user
+    * checkSignIn(): Call backend API to check whether the user has signed in, and return the result
+    * checkEmailDuplicate(email): Call backend API to check whether the email is duplicated, and return the result
+    * checkNicknameDuplicate(nickname): Call backend API to check whether the nickname is duplicated, and return the result
+    * checkStudentIdDuplicate(student_id): Call backend API to check whether the student id is duplicated, and return the result
 
-2. Document
-    * postDocument(document): Call backend API to create Document, and return the result
-    * getDocumentById(document_id: int): Call backend API, and return the document
-    * putDocumentById(document_id: int, document): Call backend API to edit Document, and return the document
+2. TellMe
+    * postDocument(document): Call backend API to create document, and return the result
+    * getDocument(document_title): Call backend API to get document by document title, and return the document
+    * getLatestDocuments(): Call backend API to get documents by submit time, and return the documents
+    * putDocument(document): Call backend API to edit document, and return the document
+    * getPhoto(photo_title): Call backend API to get photo by photo title, and return the photo
+    * checkPhotoDuplicate(photo_title): Call backend API to check whether the photo title is duplicated, and return the result
+    * getDebates(document_title): Call backend API to get debates by document title, and return the debates
+    * getDebateComments(debate_id): Call backend API to get debate comments by deabte id, and return the debate comments
+    * postDebateComment(comment, debate_id): Call backend API to create debate comment, and result the result
 
-3. Photo
-    * postPhoto(photo): Call backend API to post Photo, and return the result
-    * getPhotoByTitle(photo_title: string): Call backend API to get Photo by photo_title, and return the result
-    * putPhotoByTitle(photo_title: string, photo): Call backend API to edit Photo by photo_title, and return the result
-
-4. Debate
-    * getDebatesByDocumentId(document_id: int): Call backend API to get Debates by document_id, and return the result
-    * postDebateByDocumentId(document_id: int, debate): Call backend API to edit the debate, and result the result
-    * getDebateByDebateId(docment_id: int, debate_id: int): Call backend API to get debate by debate_id, and return the result
-
-5. Debate Comment
-    * getDebateCommentsByDebateId(debate_id: int): Call backend API to get debate comments by debate_id, and return the result
-    * postDebateCommentByDebateId(debate_id: int, comment): Call backend API to create debate comment, and return the result
-
-6. Petition
+3. HearUs
     * postPetition(petition): Call backend API to create petition, and return the result
-    * getPetitionsByCategoryAndVoteNumber(category: string): Call backend API to get petitions by category, and return the result sorted by decreasing order
-    * getPetitionsByCategoryAndDeadline(category: string): Call backend API to get petitions by category, and return the result sorted by lates
-    * getPetitionByPetitionId(petition_id: int): Call backend API to get petition by petition_id, and return the result.
--getPetitionsByUserId(user_id :int): Call backend API to get petitions by user_id, and return the result
-
-7. Petition Comment
-    * getPetitionCommentsByPetitionId(petition_id: int): Call backend API to get comments by petition_id, and return the result
-    * postPetitionComments(petition_id: int, comment): Call backend API to create comment, and return the result
+    * getAllPetitions(): Call backend API, and return all the petitions
+    * getPetition(petition_url): Call backend API to get petition by patition url, and return the petition
+    * getPetitionByTitle(petition_title): Call backend API to get petition by patition title, and return the petition
+    * getPetitionByDocument(document_title): Call backend API to get petition by document title, and return the petition
+    * getMyPetitions(user_id): Call backend API to get my petitions by user id, and return the petitions
+    * getMyPetitionsByComment(): Call backend API to get my petitions by voting history, and return the petitions
+    * getPetitionComments(petition_url): Call backend API to get petition comments by petition url, and return the petition comments
+    * putPetitionVote(petition_url): Call backend API to create petition comment, and return the result
+    * getCsvFile(petition_url): Call backend API to get csv file by patition url, and return the csv file
+    * getDrawGraph(petition_url): Call backend API to get graph by patition url, and return the graph
 
 #### Frontend Relation
 Here are the relations between components. First one is for Tell Me, second one is for Hear Us.
