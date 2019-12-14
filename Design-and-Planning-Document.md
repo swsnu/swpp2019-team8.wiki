@@ -317,16 +317,6 @@ Here are the relations between components. First one is for Tell Me, second one 
 ![Frontend Relations hearus](https://user-images.githubusercontent.com/48665246/70846965-39b63880-1ea2-11ea-9ae8-49e465e9ad0d.jpg)
 
 
-Here are the relations between reducers and components.
-
-![Frontend Relations 2](https://user-images.githubusercontent.com/26313346/67157545-76652800-f368-11e9-923f-81d769fcad0e.png)
-
-![Frontend Relations 2 - 복사본](https://user-images.githubusercontent.com/26313346/67157547-77965500-f368-11e9-97b0-c6482f56e9c4.png)
-
-![Frontend Relations 2 - 복사본 (2)](https://user-images.githubusercontent.com/26313346/67157548-79601880-f368-11e9-964c-c91188f4335c.png)
-
-![Frontend Relations 2 - 복사본 (3)](https://user-images.githubusercontent.com/26313346/67157549-7a914580-f368-11e9-90ec-3444902ecb98.png)
-
 ### Backend Design
 Detailed specifications of RESTful APIs are as following:
 
@@ -335,26 +325,35 @@ Detailed specifications of RESTful APIs are as following:
 | User             | /sign_up | X | Create new user | X | X |
 |                  | /sign_in | X | Log in | X | X |
 |                  | /sign_out | Log Out | X | X | X |
-|                  | /user/:user_id | Get specific user | X | X | X |
-|                  | /user/:email | Get specific user | X | X | X |
-|                  | /user/:student_id | Get specific user | X | X | X |
-|                  | /user/:nickname | Get specific user | X | X | X |
+|                  | /modify | Get user's info | X | modify user's info | X |
+|                  | /verifyCode/:email | Send mail with verify code | X | X | X |
+|                  | /userId/:user_id | Get specific user by id | X | X | X |
+|                  | /email/:email | Get specific user by email | X | X | X |
+|                  | /studentId/:studentId | Get specific user by studentId | X | X | X |
+|                  | /nickname/:nickname | Get specific user by nickname | X | X | X |
+|                  | /check/email/:email | Check does this email already exist | X | X | X |
+|                  | /check/stduentId/:studentId | Check does this studentId already exist | X | X | X |
+|                  | /check/nickname/:nickname | Check does this nickname already exist | X | X | X |
+|                  | /check/signin | Check does this user signed in | X | X | X |
 | Document         | /document | X | Create new document | X | X | 
-|                  | /document/:document_id | Get specific document | X | Edit document | X |
+|                  | /document/:document_title | Get specific document | X | Edit document | X |
 | Photo            | /photo | X | Create new photo | X | X | 
-|                  | /photo/:photo_title | Get specific photo | X | Edit photo | X |
+|                  | /photo/:photo_title | Get specific photo | X | X | X |
+|                  | /photo/:photo_title/related | Get photos that have related name with title | X | X | X |
+|                  | /check/:photo_title | Check does this photo's title already exist | X | X | X |
 | Debate           | /document/:document_id/debate | Get debates of specific document | Create new debate | X | X |
 |                  | /document/:document_id/debate/:debate_id | Get specific debate | X | X | X |
 | Debate Comment   | /debate/:debate_id | Get comments of specific debate | Create new comment | X | X | 
 | Petition         | /petition | X | Create new petition | X | X | 
-|                  | /petition/:category/vote | Get petitions by vote number of specific category | X | X | X |
-|                  | /petition/:category/latest | Get petitions by deadline of specific category | X | X | X |
-|                  | /petition/:petition_id | Get specific petition | X | X | X |
-|                  | /petition/:user_id | Get petitions of specific user | X | X | X |
-| Petition Comment | /petition/:petition_id/comment | Get comments of specific petition | Create new comment | X | X |
-| *Statistic       | | | | | |
+|                  | /petition/petitions | Get "ongoing/end" petition list | X | X | X | 
+|                  | /petition/petition_title/:petition_title | Search petitions by title | X | X | X |
+|                  | /petition/user/:user_id | Get petitions by user_id | X | X | X | 
+|                  | /petition/comment/related | Get petitions that req_user voted | X | X | X | 
+|                  | /petition/document_title/:document_title | Get petitions that links Tell Me Document | X | X | X | 
+|                  | /petition/:petition_url | Get specific petition by URL | X | Add 1 votes of petition | X | 
+|                  | /petition/:petition_url/download | Get csv file of petition | X | X | X |
+| Petition Comment | /petition/:petition_url/comment | Get comments of specific petition | Create new comment | X | X |
 
-*Detailed specifications of RESTful APIs of statistic will be discussed later.
 
 ## Implementation Plan
 Our implementation plan gives the division of work into sprints and people. Implementation plan is described based on the code similarity and each page related to user story. (e.g. List / Create & Edit / Detail)
