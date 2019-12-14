@@ -309,9 +309,12 @@ Below are frontend components, subcomponents, and action creators. The attribute
     * postPetitionComments(petition_id: int, comment): Call backend API to create comment, and return the result
 
 #### Frontend Relation
-Here are the relations between components.
+Here are the relations between components. First one is for Tell Me, second one is for Hear Us.
 
-![Frontend Components](https://user-images.githubusercontent.com/26313346/67157520-474eb680-f368-11e9-9e0f-6f6897ef5e33.png)
+![Frontend Relations tellme](https://user-images.githubusercontent.com/48665246/70846963-3622b180-1ea2-11ea-879e-c40eb015e594.jpg)  
+
+![Frontend Relations hearus](https://user-images.githubusercontent.com/48665246/70846965-39b63880-1ea2-11ea-9ae8-49e465e9ad0d.jpg)
+
 
 Here are the relations between reducers and components.
 
