@@ -155,109 +155,129 @@ Below are frontend components, subcomponents, and action creators. The attribute
 
 #### Frontend Algorithms
 ##### Components
-0. For pages that require sign-in to access (PetitonCreate, MyPetiton, DebateCreate)
-    * ngOnInit() : Checks whether user is signed in. If not, redirect to SnuVoice page
-
 1. SnuVoice (Main)
     * onClickTellMeButton(): Redirect to TellMe page
     * onClickHearUsButton(): Redirect to HearUs page
 
 2. SignUp
-    * onChangeEmailInput(): Change state.email(string) according to the input(email) user wrote, and check if it is SnuMail.
-    * onChangeVerifyCodeInput(): Change state.verifyCode according to the input(verify code) user wrote, and check if right or not.
-    * onChangePasswordConfirmInput(): Change state.passwordConfirm according to the input user wrote, and check if same with the password or not.
-    * onChangeNicknameInput(): Change state.Nickname according to the input(nickname) user wrote and check if the nickname already exists or not.
-    * onChangeGenderRadioButton(): Change state.genderRadio according to the gender user selected.
-    * onChangeStatusRadioButton(): Change state.statusRadio according to the status user selected.
-    * onChangeStudentRadioButton(): Change state.studentRadio according to the Degree user selected.
-    * onChangeDepartmentSelect(): Change state.selectedDepartment according to the Department user selected.
-    * onChangeMajorSelect(): Change state according.selectedMajor to the Major user selected.
-    * onClickAgreeToTermsChekcBox(): Change state.agreeToTerms if true to false, or vice versa.
-    * onClickVerifyButton(): Check the email exists at the user list, and if not, send verification code to the email that the user wrote.
-    * onClickSignUpConfirmButton(): Check all the inputs are correct. If they’re correct add new User, and Redirect to SnuVoice page. If not, alert which input is wrong.
+    * toggleVerifyModal/toggleConfirmModal(): Toggle modal state depends on sign in state
+    * onChangeEmailInput(): Change state.email(string) according to the input(email) user wrote, and check if it is SnuMail
+    * onChangeVerifyCodeInput(): Change state.verifyCode according to the input(verify code) user wrote, and check if right or not
+    * onChangePasswordInput(): Change state.password(string) according to the input(password) user wrote
+    * onChangePasswordConfirmInput(): Change state.passwordConfirm according to the input user wrote, and check if same with the password or not
+    * onChangeNicknameInput(): Change state.Nickname according to the input(nickname) user wrote and check if the nickname already exists or not
+    * onChangeGenderRadioButton(): Change state.genderRadio according to the gender user selected
+    * onChangeStatusRadioButton(): Change state.statusRadio according to the status user selected
+    * onChangeStudentIdInput(): Change state.studentId(string) according to the input(studentId) user wrote
+    * onChangeStudentRadioButton(): Change state.studentRadio according to the Degree user selected
+    * onChangeDepartmentSelect(): Change state.selectedDepartment according to the Department user selected
+    * onChangeMajorSelect(): Change state according.selectedMajor to the Major user selected
+    * onClickAgreeToTermsChekcBox(): Change state.agreeToTerms if true to false, or vice versa
+    * onClickVerifyButton(): Check the email exists at the user list, and if not, send verification code to the email that the user wrote
+    * onClickSignUpConfirmButton(): Check all the inputs are correct. If they’re correct add new user, and Redirect to SnuVoice page. If not, alert which input is wrong
     * onClickBackButton(): Redirect to SnuVoice page
+    * ngOnInit(): Check whether signed in or not
 
-3. TellMe
-    * onClickSearchConfirmButton(): Search the document according to search_input user typed. If document exists, redirect to that DocumentDetail page. Else, redirect to DocumentSearchFail page
+3. InfoEdit
+    * toggleModal(): Toggle modal state depends on sign in state
+    * onChangePasswordInput(): Change state.password(string) according to the input(password) user wrote
+    * onChangePasswordConfirmInput(): Change state.passwordConfirm according to the input user wrote, and check if same with the password or not
+    * onChangeStatusRadioButton(): Change state.statusRadio according to the status user selected
+    * onChangeStudentRadioButton(): Change state.studentRadio according to the Degree user selected
+    * onChangeDepartmentSelect(): Change state.selectedDepartment according to the Department user selected
+    * onChangeMajorSelect(): Change state according.selectedMajor to the Major user selected
+    * ngOnInit(): Check whether signed in or not
+    * onClickConfirmButton (): Edit user information
+
+4. TellMe
     * onClickCreateButton(): Redirect to DocumentCreate page
+    * onClickPhotoButton (): Redirect to PhotoCreate page
 
-4. DocumentSearchFail
-    * onClickSearchConfirmButton(): Search the document according to search_input user typed. If document exists, redirect to that DocumentDetail page. Else, redirect to DocumentSearchFail page
+5. DocumentSearchFail
     * onClickCreateButton(): Redirect to DocumentCreate page
+    * onClickPhotoButton (): Redirect to PhotoCreate page
 
-5. DocumentDetail
-    * mdToText(): Change MarkDown to Text (executes while first rendering)
+6. DocumentDetail
     * onClickEditButton(): Redirect to DocumentEdit page of the document user is in
-    * onClickDebateButton(): Redirect to DebateList of the document
+    * onClickDebateButton(): Redirect to DebateList page of the document
 
-6. DocumentCreate / DocumentEdit
-    * mdToText(): Change MarkDown to Text (executes when user clicks preview_tab _button)
-    * onClickDocumentConfirmButton(): Finish creating/editing the document and redirect to the DocumentDeail page
+7. DocumentCreate
+    * onClickDocumentConfirmButton(): Finish creating the document and redirect to the DocumentDeail page
+    * onChangeDocumentTitle(): Update state of document title
     * onClickDocumentCancelButton(): Redirect to the page user was in without saving
-    * onClickPhotoButton(): Redirect to PhotoUpload page
     * onClickTabButton(): Write tab to Preview tab or vice versa
 
-7. PhotoUpload
-    * mdToText(): Change MarkDown to Text (executes when user clicks preview_content_tab _button)
-    * onClickPhotoConfirmButton(): Finish uploading the photo, and redirect to the page the user was in
-    * onClickPhotoTabButton(): Edit Photo Tab to Preview tab or vice versa
-    * onClickContentTabButton()– Write Content Tab to Preview Content Tab or vice versa
-    * onClickSelectButton(): Upload the photo
+8. DocumentEdit
+    * onClickDocumentConfirmButton(): Finish creating the document and redirect to the DocumentDeail page
+    * onClickDocumentCancelButton(): Redirect to the page user was in without saving
+    * onClickPhoto(): Redirect to PhotoUpload page
+    * onClickTabButton(): Write tab to Preview tab or vice versa
+    * onCompareTexts(): Compare text and display differences
 
-8. DebateList
+9. PhotoDetail
+    * onClickPhotoCancelButton(): Redirect to current page
+    * onClickCopyURL(): Copy the url of the photo
+
+10. PhotoUpload
+    * onChangePhotoTitleInput(): Update state of photo title
+    * onClickPhotoConfirmButton(): Finish uploading the photo, and redirect to the page the user was in
+    * onClickPhotoCancelButton(): Redirect to current page
+    * onClickContentTabButton(): Write Content Tab to Preview Content Tab or vice versa
+    * handlePhoto(): If photo is uploaded, call fileUpload()
+    * fileUpload(): Send photo to Google and get coordinates of the faces
+    * getPhotoInfo(): Save coordinates information
+    * drawInCanvas(): Draw boxes and blur on the photo
+    * onImgLoad(): If photo is uploaded, save information of it
+
+11. DebateList
     * onClickDeabteTitleButton(): Redirect to DebateDetail page that user clicked
     * onClickNewDebateButton(): Redirect to DebateCreate page
+    * onClickDebateCancelButton(): Redirect to current page
 
-9. DebateCreate
-    * onClickDebateConfirmButton(): Finish creating the debate and Redirect to the DebateDetail page
+12. DebateCreate
+    * onClickDebateConfirmButton(): Finish creating the debate and redirect to the DebateDetail page
     * onClickDebateCancelButton(): Redirect to the page user was in without saving
+    * ngOnInit(): Check whether signed in or not
 
-10. DebateDetail
-    * onClickCommentConfirmButton(): Add comment
-
-11. HearUs
-    * onClickSearchConfirmButton(): Search the petition according to search_input user typed and Redirect to PetitionList page
-    * onClickCreateButton(): Redirect to PetitionCreate page
-    * onClickDetailButton(): Redirect to PetitionDetail page
+13. HearUs
+    * onClickCategoryButton(): Show petitions according to the category user clicked
     * onClickListButton(): Redirect to PetitionList page
-    * onClickMyPetititonButton(): Redirect to MyPetiton page
-    * onClickCategoryButton(): Show petitions according to the category user clicked
-
-12. PetitonList / PetitonSearch
-    * onClickSearchConfirmButton(): Search the petition according to search_input user typed and redirect to PetitionList page
     * onClickCreateButton(): Redirect to PetitionCreate page
-    * onClickDetailButton(): Redirect to PetitionDetail page
     * onClickMyPetititonButton(): Redirect to MyPetiton page
+
+14. MyPetition
+    * onClickTabButton(): Change tab Author to Voter of vice versa
+    * onClickDetailButton(): Redirect to PetitionDetail page
+    * onClickMoreButton(): Show more/other petitions
+    * ngOnInit(): Check whether signed in or not
+
+15. PetitonList
+    * onClickPetitionTabButton(): Ongoing Petiton tab to Finished Petiton tab or vice versa
     * onClickCategoryButton(): Show petitions according to the category user clicked
-    * onClickListNumberButton(): Show petitions according to the Number user clicked
-    * onClickPetitionTabButton(): Ongoing Petiton Tab to Finished Petiton Tab or vice versa
     * onClickPetitonOrderTabButton(): Sort petitions according to the button user clicked
-
-13. MyPetition
-    * onClickSearchConfirmButton(): Search the petition according to search_input user typed and redirect to PetitionList page
-    * onClickCreateButton(): Redirect to PetitionCreate page
     * onClickDetailButton(): Redirect to PetitionDetail page
-    * onClickListNumberButton(): Show more/other petitions from the list according to the Number that the user clicked
+    * onClickListPrevButton(): Show prev petitions according to the number user clicked
+    * onClickListNumberButton(): Show petitions according to the number user clicked
+    * onClickListNextButton(): Show next petitions according to the number user clicked
+    * onClickCreateButton(): Redirect to PetitionCreate page
+    * onClickMyPetititonButton(): Redirect to MyPetiton page
 
-14. PetitionDetail
-    * onClickCopyButton(): Copy the url of the page
-    * onClickListNumberButton(): Show comments according to the Number user clicked
-    * onClickVoteButton(): Vote to the petition
-    * onClcikStatButton(): Redirect to PetitionStatistic page
+16. PetitionDetail
+    * onClickCommentConfirmButton (): Create comment
+    * onClickDownloadCsvButton(): Download the csv file about more specified statistic
+    * onClickListPrevButton(): Show prev petitions according to the number user clicked
+    * onClickListNumberButton(): Show petitions according to the number user clicked
+    * onClickListNextButton(): Show next petitions according to the number user clicked
+    * onClickCopyURL(): Copy the url of the page
 
-15. PetitionCreate
+17. PetitionCreate
+    * ngOnInit(): Check whether signed in or not
     * onClickAgreeToTermsCheckbox(): Change state of the checkbox
     * onClickCategorySelect(): Change category of the petition
     * onClickLinkAddButton(): Add link to the petition
     * onClickLinkDeleteButton(): Delete the link that user chose
-    * onClickTagAddButton(): Add tag to the petition
-    * onClickTagDeleteButton(): Delete chosen tag
     * onClickPetitonConfirmButton(): Finish creating the petition and redirect to PetitonDetail page
     * onClickPetitonCancelButton(): Redirect to the page user was previously in without saving
-
-16. PetitionStatistic
-    * onClickTrendsCheckbox(): Change the element of the trend graph
-    * onClickDownloadButton(): Download the Excel file about more specified statistic
 
 ##### Subcomponents
 
