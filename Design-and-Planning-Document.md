@@ -262,10 +262,21 @@ Below are frontend components, subcomponents, and action creators. The attribute
 ##### Subcomponents
 
 1. UpperBar
-    * onClickSignInButton(): Check if email and password is entered (input). If exists, sign in. Else, alert “Email or Password is wrong”
-    * onClickSignUpButton(): Redirect to SingUp page
+    * toggleModal(): Toggle modal state depends on sign in state
+    * onKeyPress(): If enter is pressed, click 'Sign In' button
+    * onClickSignUpButton(): Redirect to SignUp page
+    * onClickSignInButton(): Check whether email and password is entered. If exists, sign in. If not, alert "Please check your mail or password."
     * onClickSignOutButton(): Sign out
-    * onClickCrossOverButton(): If user is in tell-me, redirect to HearUs page., if user is in hear-us redirect to TellMe page
+
+2. TellMeSearchBar
+    * onKeyPress(): If enter is pressed, search the input keyword
+    * onChangeSearchInput(): Update state of search input
+    * onClickSearchConfirmButton(): Show the documents and photos with title and contents containing the searched key word. If there is an exact match, the search will redirect to that page
+
+3. HearUsSearchBar
+    * onKeyPress(): If enter is pressed, search the input keyword
+    * onChangeSearchInput(): Update state of search input
+    * onClickSearchConfirmButton(): Show the petitions with title and contents containing the searched key word.
 
 ##### Action creators
 
