@@ -1,6 +1,7 @@
 ## Document Revision History
 * Rev. 1.0 2019-10-18 - initial version
 * Rev. 1.1 2019-10-20 - project sprint 2
+* Rev. 1.2 2019-12-14 - project sprint 6
 
 ## System Architecture
 This is simple diagram about our overall architecture.
