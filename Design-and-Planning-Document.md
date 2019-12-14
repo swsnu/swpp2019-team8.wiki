@@ -151,7 +151,7 @@ The views are listed on the left hand side (frontend), and related models are li
 #### Frontend Component
 Below are frontend components, subcomponents, and action creators. The attributes and the methods of each component are listed in each box.
 
-![Frontend Components](https://user-images.githubusercontent.com/26313346/67157346-d3abaa00-f365-11e9-9738-d59e4f4ddc3f.png)
+![Frontend Components](https://user-images.githubusercontent.com/26313346/70846518-5c921e00-1e9d-11ea-9838-745396585a54.png)
 
 #### Frontend Algorithms
 ##### Components
