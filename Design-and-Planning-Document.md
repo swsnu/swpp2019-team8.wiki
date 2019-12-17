@@ -45,21 +45,30 @@ Below are descriptions of functionality and requirements for each page:
     * Get email, password, nickname, gender, status as user inputs
     * If status is ‘Student’, user must additionally input Student ID, Department, Major and Degree
 
-3. Tell Me page (‘/tell_me’)
-    * Search document
-    * Explanation: describe _Tell Me_ service and explain website rules
+3. Profile update page ('/user/edit)
+    * Show current user information
+    * Click 'Change Status' button to update status (major, department, etc.)
+    * Click 'Change Password' button to update password
 
-4. Document Search Fail page (‘/tell_me/search_fail/:document_title’)
+4. Tell Me page (‘/tell_me’)
     * Search document
-    * Recommend user to create new document
+    * Access to recently edited documents
+    * Explanation: describe _Tell Me_ service and explain website rules/how-to-use instructions
 
-5. Document Detail page (‘/tell_me/documents/:document_title’)
+5. Document Search Fail page (‘/tell_me/search_fail/:document_title’)
+    * Search document
+    * Show search results
+    * Recommend user to create new document ('Create Button')
+    * Recommend user to upload photo ('Upload Button')
+
+6. Document Detail page (‘/tell_me/documents/:document_title’)
     * Search document
     * Show title and content of searched document
+    * Show tagged petitions if they exist
     * Click ‘Edit’ button to navigate to Document Edit page
     * Click ‘Debate’ button to navigate to Debate List page
 
-6. Document Create page (‘/tell_me/create’)
+7. Document Create page (‘/tell_me/create’)
     * Create new document
     * Get document title, content as user inputs
     * There are two tabs, ‘Write’ and ‘Preview’
@@ -68,37 +77,35 @@ Below are descriptions of functionality and requirements for each page:
     * Click ‘Add Photo’ button to navigate to Photo Upload page
     * Click ‘Confirm’ button to create new document with current user inputs, and navigate to that document’s Document Detail page
 
-7. Document Edit page (‘tell_me/documents/:document_title/edit’)
+8. Document Edit page (‘tell_me/documents/:document_title/edit’)
     * Edit existing document
     * Functions and requirements are same as Document Create page, except title and content input textareas are already filled with existing document’s title and content
 
-8. Photo Upload page (‘/tell_me/photo’)
-    * Upload photo
+9. Photo Upload page (‘/tell_me/photo’)
+    * Upload photo (Max size 5MB)
     * Allow selectively blurring out parts of photo (faces and texts)
     * Get photo image file, photo title, and photo explanation as user inputs
-    * Once photo is input, it is shown on the page
-    * There are two tabs for Photo Preview, ‘Original’ and ‘Preview’
-    * In ‘Original’, the photo is shown with white rectangles over any faces/texts detecting in the photo (using OCR based ML)
-    * If a rectangle is clicked, it becomes red
-    * In ‘Preview’ tab, if any rectangle is clicked in ‘Original’, the corresponding area covered by that rectangle is now     * blurred, and all rectangles are invisible 
-    * Click ‘Confirm’ button to navigate back to Document Edit page. Now, there is a link of the uploaded image (usable when writing document content) below the ‘Upload Photo’ button
+    * Once photo is input, it is shown on the page with red borders around detected faces (using OCR)
+    * If user clicks on red boxes, the area blur/unblur
+    * If user clicks on any other areas, the area around click blurs (blur size proportional to photo size)
+    * Click 'Upload' button to create and redirect to the created photo document page
 
-9. Debate List page (‘/tell_me/documents/:document_title/debates’)
+10. Debate List page (‘/tell_me/documents/:document_title/debates’)
     * Show list of debates about chosen document
     * Click on debate title to navigate to corresponding debate’s Debate Detail page
     * Click ‘New’ button to navigate to Debate Create page
 
-10. Debate Detail page (‘/tell_me/documents/:document_title/debates/:debate_id’)
-    * Show debate comments
+11. Debate Detail page (‘/tell_me/documents/:document_title/debates/:debate_id’)
+    * Show debate comments (user's comments are shown on left side, like normal chatting service)
     * Get debate comment as user input
     * Click ‘Confirm’ button to post comment (input)
 
-11. Debate Create page (‘/tell_me/documents/:document_title/debates/create’)
+12. Debate Create page (‘/tell_me/documents/:document_title/debates/create’)
     * Create debate
     * Get debate title and debate content as user input
     * Click ‘Confirm’ to create new document with current user inputs, and navigate to that debate’s Debate Detail page
 
-12. Hear Us page (‘/hear_us’)
+13. Hear Us page (‘/hear_us’)
     * Search petition
     * Show petitions
     * 5 top voted and the 5 latest petitions are listed
@@ -107,32 +114,31 @@ Below are descriptions of functionality and requirements for each page:
     * Click ‘Mine’ button to navigate to My Petition page
     * Click ‘+’ button to navigate to Petition List page
 
-13. Petition Search page (‘/hear_us/search/:petition_title’)
+14. Petition Search page (‘/hear_us/search/:petition_title’)
     * Show search results
     * If result exists, show available petitions
     * Available petitions can be organized in specific orders (such as latest, top votes, etc.) by pressing on corresponding tabs 
     * Click ‘Create’ to navigate to Petition Create page
 
-14. Petition List page (‘/hear_us/petitions’)
+15. Petition List page (‘/hear_us/petitions’)
     * Show petitions
     * Click on any ‘Category’ button to only show petitions of that corresponding category
     * Petitions are listed depending on current tab. Tabs include: ‘Latest’, ‘Top Votes’, ‘Almost Due’
 
-15. Petition Detail page (‘/hear_us/petition/:petition_url’)
+16. Petition Detail page (‘/hear_us/petition/:petition_url’)
     * Show chosen petition, its details, its progress status and vote number
     * Show statistics of chosen petition votes
     * Get Petition Comment as user input
     * Show comments of chosen petition
-    * Click ‘More Statistics’ to navigate to Petition Statistic page
-    * Click ‘Copy’ button to copy distribution link of current petition
+    * Click ‘Share’ button to share current petition (using SNS)
     * Click ‘Vote’ button to vote to chosen petition
 
-16. Petition Create page (‘/hear_us/create’)
+17. Petition Create page (‘/hear_us/create’)
     * Create new petition
     * Get petition title, content, category, link and tag as user inputs
     * Click ‘Confirm’ button to create new petition and navigate to that petition’s Petition Detail page
 
-17. My Petition page (‘/hear_us/my_petition)
+18. My Petition page (‘/hear_us/my_petition)
     * Show petitions created by current user
     * Click petition title to navigate to that petition’s Petition Detail page
     * Click ‘New’ button to navigate to Petition Create page
