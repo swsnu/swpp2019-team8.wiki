@@ -31,7 +31,7 @@ _Tell Me_ uses 4 models, ‘Document’, ‘Photo’, ‘Debate’, and ‘Debat
 ### View
 Here is user interface for view design.
 
-![View](https://user-images.githubusercontent.com/26313346/67157192-d3aaaa80-f363-11e9-8636-dc5558d329e7.png)
+![View](https://user-images.githubusercontent.com/48646713/70981539-ad518300-20f8-11ea-9e7f-264c520a9f52.png)
 
 Below are descriptions of functionality and requirements for each page:
 
