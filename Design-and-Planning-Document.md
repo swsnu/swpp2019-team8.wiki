@@ -6,19 +6,21 @@
 ## System Architecture
 This is simple diagram about our overall architecture.
 
-![All System arch](https://user-images.githubusercontent.com/48665246/67032833-5f97b900-f14f-11e9-816c-4111e50cb0d5.png)
+![Poster_SNUVOICE](https://user-images.githubusercontent.com/48665265/70966342-4622d700-20d6-11ea-9fdf-5f0c25b95929.png)
 
 We use React and Redux for the frontend view, and Django for the backend model. 
 
 Users can use our service by sending HTTP requests to our frontend. Our frontend will accept that HTTP request and parse data (using JSON) to send request to backend. 
 
 The backend will take requests, process it, and send response data to the frontend (if any), which will then send an HTTP response to the user.
+
+We use Celery and redis for petition status change(changes when 1day, 21days after created), and drawing statistic graph(every 3AM and 3PM)
  
 The architecture uses many Views and Models, which are explained below.
 
 ### Model
 
-![System Architecture Model](https://user-images.githubusercontent.com/48665246/67032884-7807d380-f14f-11e9-8eb7-a1c3c9673e7b.png)
+![System Architecture Model](https://user-images.githubusercontent.com/48665265/70966279-0956e000-20d6-11ea-8d26-1cffa6562aa6.png)
 
 This is the relation schema diagram of our architecture’s models. There are 7 models in our architecture. **Bold** attributes are primary keys, and other (non-bold) attributes are foreign keys.
 
@@ -47,7 +49,7 @@ Below are descriptions of functionality and requirements for each page:
     * Search document
     * Explanation: describe _Tell Me_ service and explain website rules
 
-4. Document Search Fail page (‘/tell_me/search_fail’)
+4. Document Search Fail page (‘/tell_me/search_fail/:document_title’)
     * Search document
     * Recommend user to create new document
 
@@ -105,9 +107,8 @@ Below are descriptions of functionality and requirements for each page:
     * Click ‘Mine’ button to navigate to My Petition page
     * Click ‘+’ button to navigate to Petition List page
 
-13. Petition Search page (‘/hear_us/search’)
+13. Petition Search page (‘/hear_us/search/:petition_title’)
     * Show search results
-    * If no results exist, recommend user to create new petition
     * If result exists, show available petitions
     * Available petitions can be organized in specific orders (such as latest, top votes, etc.) by pressing on corresponding tabs 
     * Click ‘Create’ to navigate to Petition Create page
@@ -117,7 +118,7 @@ Below are descriptions of functionality and requirements for each page:
     * Click on any ‘Category’ button to only show petitions of that corresponding category
     * Petitions are listed depending on current tab. Tabs include: ‘Latest’, ‘Top Votes’, ‘Almost Due’
 
-15. Petition Detail page (‘/hear_us/:petition_id’)
+15. Petition Detail page (‘/hear_us/petition/:petition_url’)
     * Show chosen petition, its details, its progress status and vote number
     * Show statistics of chosen petition votes
     * Get Petition Comment as user input
@@ -131,19 +132,18 @@ Below are descriptions of functionality and requirements for each page:
     * Get petition title, content, category, link and tag as user inputs
     * Click ‘Confirm’ button to create new petition and navigate to that petition’s Petition Detail page
 
-17. My Petition page (‘/hear_us/my_petition/:user_id)
+17. My Petition page (‘/hear_us/my_petition)
     * Show petitions created by current user
     * Click petition title to navigate to that petition’s Petition Detail page
     * Click ‘New’ button to navigate to Petition Create page
 
-18. Petition Statistic page (‘/hear_us/:petition_id/statistics’)
-    * Show pie chart/graphs of votes depending on gender, college, entrance year
-    * Click ‘Download’ button to download those statistics in an excel form
 
 ### Axios
 Below is the axios design.
 
-![Axios](https://user-images.githubusercontent.com/26313346/67157318-90e9d200-f365-11e9-914d-f31ac824ea55.png)
+![Controller](https://user-images.githubusercontent.com/48665265/70966229-e3c9d680-20d5-11ea-98f8-4e7202dfc0a1.png)
+
+
 
 The views are listed on the left hand side (frontend), and related models are listed on the right hand side (backend). Rightward arrows represent http requests with user inputs from the view, and leftward arrows represent http responses with data from the model. Above the arrows are the API that the axios uses to transfer JSON data (located below the arrow).
 
